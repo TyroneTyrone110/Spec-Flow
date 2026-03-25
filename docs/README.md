@@ -51,6 +51,7 @@ The [references/](references/) directory contains deep-dive documentation:
 - [Artifact Archival](references/artifact-archival.md) - Post-deployment cleanup
 - [Workflow Detection](references/workflow-detection.md) - Auto-detection utilities
 - [MAKER Error Correction](references/maker-error-correction.md) - Task decomposition methodology
+- [LiteLLM Integration](references/litellm-integration.md) - Using LiteLLM as a unified LLM gateway
 
 ## Examples
 
